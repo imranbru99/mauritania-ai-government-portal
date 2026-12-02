@@ -1,0 +1,566 @@
+{
+  "name": "Mauritania",
+  "slug": "mauritania",
+  "iso2": "MR",
+  "accent": "#00A95C",
+  "capital": "Nouakchott",
+  "officialName": "Islamic Republic of Mauritania",
+  "tagline": "Nouakchott desks for the Ministry of Health and the civil registry",
+  "population": "≈4.9 million",
+  "departmentsOnline": 8,
+  "languages": [
+    "Arabic",
+    "French"
+  ],
+  "heroVariant": "banner",
+  "valueProps": [
+    "Health-center steps written for the Ministry of Health",
+    "Civil-status questions pointed at the Interior",
+    "Wilaya routing for Nouakchott, Nouadhibou, and Néma"
+  ],
+  "priorityServices": [
+    "health",
+    "national-education",
+    "finance",
+    "interior",
+    "social-action",
+    "fisheries"
+  ],
+  "nationalFocus": "Sending health-center, school, and civil-status files to the Nouakchott ministry that holds them.",
+  "geo": {
+    "levels": [
+      "Wilaya",
+      "Moughataa",
+      "Commune"
+    ],
+    "regions": [
+      {
+        "name": "Nouakchott",
+        "districts": [
+          {
+            "name": "Tevragh-Zeina",
+            "areas": [
+              "Tevragh-Zeina",
+              "Ksar",
+              "El Mina edge"
+            ]
+          },
+          {
+            "name": "Dar Naim",
+            "areas": [
+              "Dar Naim",
+              "Teyarett",
+              "Arafat"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Dakhlet Nouadhibou",
+        "districts": [
+          {
+            "name": "Nouadhibou",
+            "areas": [
+              "Nouadhibou",
+              "Cansado",
+              "Numerowatt"
+            ]
+          },
+          {
+            "name": "Chami",
+            "areas": [
+              "Chami",
+              "Port",
+              "Camp"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Hodh Ech Chargui",
+        "districts": [
+          {
+            "name": "Néma",
+            "areas": [
+              "Néma",
+              "Oualata road",
+              "Bassikounou"
+            ]
+          },
+          {
+            "name": "Timbedra",
+            "areas": [
+              "Timbedra",
+              "Amourj",
+              "Adel Bagrou"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Trarza",
+        "districts": [
+          {
+            "name": "Rosso",
+            "areas": [
+              "Rosso",
+              "Keur Macène",
+              "R'Kiz"
+            ]
+          },
+          {
+            "name": "Boutilimit",
+            "areas": [
+              "Boutilimit",
+              "Tékane",
+              "Mederdra"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Assaba",
+        "districts": [
+          {
+            "name": "Kiffa",
+            "areas": [
+              "Kiffa",
+              "Guerou",
+              "Kankossa"
+            ]
+          },
+          {
+            "name": "Guerou",
+            "areas": [
+              "Guerou",
+              "Kamour",
+              "Boumdeid"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Adrar",
+        "districts": [
+          {
+            "name": "Atar",
+            "areas": [
+              "Atar",
+              "Chinguetti",
+              "Ouadane"
+            ]
+          },
+          {
+            "name": "Chinguetti",
+            "areas": [
+              "Chinguetti",
+              "Aoujeft",
+              "El Berbera"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "quality": {
+    "unique": true,
+    "featuresComplete": true,
+    "readmeContact": true,
+    "version": 2
+  },
+  "governmentForm": "Presidential Islamic republic. The president is head of state and appoints the prime minister, who leads the government.",
+  "executive": "President Mohamed Ould Ghazouani is head of state. Prime Minister Mokhtar Ould Djay leads the government. Verified 2 December 2026.",
+  "repoDescription": "Mauritania citizen desk for Prime Minister Mokhtar Ould Djay's government, the Ministry of Health, and the Nouakchott civil registry.",
+  "sources": [
+    "https://www.primature.gov.mr/",
+    "https://en.wikipedia.org/wiki/Government_of_Mauritania"
+  ],
+  "ministries": [
+    {
+      "slug": "health",
+      "name": "Ministry of Health",
+      "icon": "Stethoscope",
+      "description": "The Ministry of Health runs the national hospital center in Nouakchott and the regional health centers.",
+      "services": [
+        {
+          "name": "Health center file",
+          "description": "A patient opens a file at a regional health center Residents of Mauritania file this with Ministry of Health."
+        },
+        {
+          "name": "Referral to Nouakchott",
+          "description": "A regional center refers a patient to the national hospital center Residents of Mauritania file this with Ministry of Health."
+        },
+        {
+          "name": "Vaccination card",
+          "description": "A center updates a child's vaccination card Residents of Mauritania file this with Ministry of Health."
+        }
+      ],
+      "commonIssues": [
+        "In Mauritania, which counter accepts Health center file when the applicant lives outside the main city",
+        "A Referral to Nouakchott file was sent back because a stamp, photo, or supporting page was missing",
+        "How to correct a legal-name spelling on Vaccination card after the receipt was already issued"
+      ],
+      "documentTips": [
+        "Use the same legal name on every page of the Health center file packet, matching the civil identity record.",
+        "Scan Referral to Nouakchott supporting papers in color so seals, dates, and all four corners stay readable."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Health center file",
+          "steps": [
+            {
+              "title": "Confirm the desk and the rule",
+              "body": "A patient opens a file at a regional health center Residents of Mauritania file this with Ministry of Health."
+            },
+            {
+              "title": "Match identity papers",
+              "body": "The name, date of birth, and address on the Health center file form must match the identity document Mauritania already holds."
+            },
+            {
+              "title": "Submit and keep the reference",
+              "body": "Lodge Health center file at Ministry of Health and store the receipt number so the request can be chased without starting again."
+            }
+          ]
+        }
+      ],
+      "role": "health"
+    },
+    {
+      "slug": "national-education",
+      "name": "Ministry of National Education",
+      "icon": "GraduationCap",
+      "description": "National Education runs public schools and examinations Residents of Mauritania use Ministry of National Education for this work.",
+      "services": [
+        {
+          "name": "Public school place",
+          "description": "Parents seek a place in a public school Residents of Mauritania file this with Ministry of National Education."
+        },
+        {
+          "name": "Baccalaureate result",
+          "description": "A candidate requests a baccalaureate result Residents of Mauritania file this with Ministry of National Education."
+        },
+        {
+          "name": "School transfer",
+          "description": "A pupil moving wilayas asks for a transfer paper Residents of Mauritania file this with Ministry of National Education."
+        }
+      ],
+      "commonIssues": [
+        "In Mauritania, which counter accepts Public school place when the applicant lives outside the main city",
+        "A Baccalaureate result file was sent back because a stamp, photo, or supporting page was missing",
+        "How to correct a legal-name spelling on School transfer after the receipt was already issued"
+      ],
+      "documentTips": [
+        "Use the same legal name on every page of the Public school place packet, matching the civil identity record.",
+        "Scan Baccalaureate result supporting papers in color so seals, dates, and all four corners stay readable."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Public school place",
+          "steps": [
+            {
+              "title": "Confirm the desk and the rule",
+              "body": "Parents seek a place in a public school Residents of Mauritania file this with Ministry of National Education."
+            },
+            {
+              "title": "Match identity papers",
+              "body": "The name, date of birth, and address on the Public school place form must match the identity document Mauritania already holds."
+            },
+            {
+              "title": "Submit and keep the reference",
+              "body": "Lodge Public school place at Ministry of National Education and store the receipt number so the request can be chased without starting again."
+            }
+          ]
+        }
+      ],
+      "role": "education"
+    },
+    {
+      "slug": "finance",
+      "name": "Ministry of Finance",
+      "icon": "Banknote",
+      "description": "The Ministry of Finance collects taxes and customs duties Residents of Mauritania use Ministry of Finance for this work.",
+      "services": [
+        {
+          "name": "Tax identification",
+          "description": "A business obtains a tax identification Residents of Mauritania file this with Ministry of Finance."
+        },
+        {
+          "name": "Tax declaration",
+          "description": "A taxpayer files the declaration the revenue office requires Residents of Mauritania file this with Ministry of Finance."
+        },
+        {
+          "name": "Customs declaration",
+          "description": "An importer files a customs declaration at Nouakchott or Nouadhibou Residents of Mauritania file this with Ministry of Finance."
+        }
+      ],
+      "commonIssues": [
+        "In Mauritania, which counter accepts Tax identification when the applicant lives outside the main city",
+        "A Tax declaration file was sent back because a stamp, photo, or supporting page was missing",
+        "How to correct a legal-name spelling on Customs declaration after the receipt was already issued"
+      ],
+      "documentTips": [
+        "Use the same legal name on every page of the Tax identification packet, matching the civil identity record.",
+        "Scan Tax declaration supporting papers in color so seals, dates, and all four corners stay readable."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Tax identification",
+          "steps": [
+            {
+              "title": "Confirm the desk and the rule",
+              "body": "A business obtains a tax identification Residents of Mauritania file this with Ministry of Finance."
+            },
+            {
+              "title": "Match identity papers",
+              "body": "The name, date of birth, and address on the Tax identification form must match the identity document Mauritania already holds."
+            },
+            {
+              "title": "Submit and keep the reference",
+              "body": "Lodge Tax identification at Ministry of Finance and store the receipt number so the request can be chased without starting again."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "interior",
+      "name": "Ministry of the Interior",
+      "icon": "Shield",
+      "description": "The Interior keeps civil status and supervises the wilayas Residents of Mauritania use Ministry of the Interior for this work.",
+      "services": [
+        {
+          "name": "Civil status extract",
+          "description": "A person requests a civil-status extract Residents of Mauritania file this with Ministry of the Interior."
+        },
+        {
+          "name": "National identity card",
+          "description": "Citizens apply for the national identity card Residents of Mauritania file this with Ministry of the Interior."
+        },
+        {
+          "name": "Residence certificate",
+          "description": "A commune confirms residence Residents of Mauritania file this with Ministry of the Interior."
+        }
+      ],
+      "commonIssues": [
+        "In Mauritania, which counter accepts Civil status extract when the applicant lives outside the main city",
+        "A National identity card file was sent back because a stamp, photo, or supporting page was missing",
+        "How to correct a legal-name spelling on Residence certificate after the receipt was already issued"
+      ],
+      "documentTips": [
+        "Use the same legal name on every page of the Civil status extract packet, matching the civil identity record.",
+        "Scan National identity card supporting papers in color so seals, dates, and all four corners stay readable."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Civil status extract",
+          "steps": [
+            {
+              "title": "Confirm the desk and the rule",
+              "body": "A person requests a civil-status extract Residents of Mauritania file this with Ministry of the Interior."
+            },
+            {
+              "title": "Match identity papers",
+              "body": "The name, date of birth, and address on the Civil status extract form must match the identity document Mauritania already holds."
+            },
+            {
+              "title": "Submit and keep the reference",
+              "body": "Lodge Civil status extract at Ministry of the Interior and store the receipt number so the request can be chased without starting again."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "social-action",
+      "name": "Ministry of Social Action",
+      "icon": "HandHeart",
+      "description": "Social Action runs social assistance programs Residents of Mauritania use Ministry of Social Action for this work.",
+      "services": [
+        {
+          "name": "Social assistance application",
+          "description": "A household applies for social assistance Residents of Mauritania file this with Ministry of Social Action."
+        },
+        {
+          "name": "Disability file",
+          "description": "A family opens a disability file Residents of Mauritania file this with Ministry of Social Action."
+        },
+        {
+          "name": "Community list",
+          "description": "A commune asks how a household is added to an assistance list Residents of Mauritania file this with Ministry of Social Action."
+        }
+      ],
+      "commonIssues": [
+        "In Mauritania, which counter accepts Social assistance application when the applicant lives outside the main city",
+        "A Disability file file was sent back because a stamp, photo, or supporting page was missing",
+        "How to correct a legal-name spelling on Community list after the receipt was already issued"
+      ],
+      "documentTips": [
+        "Use the same legal name on every page of the Social assistance application packet, matching the civil identity record.",
+        "Scan Disability file supporting papers in color so seals, dates, and all four corners stay readable."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Social assistance application",
+          "steps": [
+            {
+              "title": "Confirm the desk and the rule",
+              "body": "A household applies for social assistance Residents of Mauritania file this with Ministry of Social Action."
+            },
+            {
+              "title": "Match identity papers",
+              "body": "The name, date of birth, and address on the Social assistance application form must match the identity document Mauritania already holds."
+            },
+            {
+              "title": "Submit and keep the reference",
+              "body": "Lodge Social assistance application at Ministry of Social Action and store the receipt number so the request can be chased without starting again."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "fisheries",
+      "name": "Ministry of Fisheries",
+      "icon": "Fish",
+      "description": "The fisheries ministry licenses the coastal fleet that lands at Nouadhibou Residents of Mauritania use Ministry of Fisheries for this work.",
+      "services": [
+        {
+          "name": "Artisanal fishing licence",
+          "description": "A fisher applies for an artisanal licence Residents of Mauritania file this with Ministry of Fisheries."
+        },
+        {
+          "name": "Vessel paper",
+          "description": "An owner updates a fishing-vessel paper Residents of Mauritania file this with Ministry of Fisheries."
+        },
+        {
+          "name": "Landing declaration",
+          "description": "A skipper files a landing declaration Residents of Mauritania file this with Ministry of Fisheries."
+        }
+      ],
+      "commonIssues": [
+        "In Mauritania, which counter accepts Artisanal fishing licence when the applicant lives outside the main city",
+        "A Vessel paper file was sent back because a stamp, photo, or supporting page was missing",
+        "How to correct a legal-name spelling on Landing declaration after the receipt was already issued"
+      ],
+      "documentTips": [
+        "Use the same legal name on every page of the Artisanal fishing licence packet, matching the civil identity record.",
+        "Scan Vessel paper supporting papers in color so seals, dates, and all four corners stay readable."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Artisanal fishing licence",
+          "steps": [
+            {
+              "title": "Confirm the desk and the rule",
+              "body": "A fisher applies for an artisanal licence Residents of Mauritania file this with Ministry of Fisheries."
+            },
+            {
+              "title": "Match identity papers",
+              "body": "The name, date of birth, and address on the Artisanal fishing licence form must match the identity document Mauritania already holds."
+            },
+            {
+              "title": "Submit and keep the reference",
+              "body": "Lodge Artisanal fishing licence at Ministry of Fisheries and store the receipt number so the request can be chased without starting again."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "agriculture",
+      "name": "Ministry of Agriculture",
+      "icon": "Wheat",
+      "description": "The Ministry of Agriculture supports oasis and river agriculture Residents of Mauritania use Ministry of Agriculture for this work.",
+      "services": [
+        {
+          "name": "Farmer registration",
+          "description": "A farmer registers for a seasonal program Residents of Mauritania file this with Ministry of Agriculture."
+        },
+        {
+          "name": "Irrigation plot query",
+          "description": "A grower asks about an irrigation plot along the Senegal River Residents of Mauritania file this with Ministry of Agriculture."
+        },
+        {
+          "name": "Date-palm support",
+          "description": "An oasis farmer asks about date-palm support Residents of Mauritania file this with Ministry of Agriculture."
+        }
+      ],
+      "commonIssues": [
+        "In Mauritania, which counter accepts Farmer registration when the applicant lives outside the main city",
+        "A Irrigation plot query file was sent back because a stamp, photo, or supporting page was missing",
+        "How to correct a legal-name spelling on Date-palm support after the receipt was already issued"
+      ],
+      "documentTips": [
+        "Use the same legal name on every page of the Farmer registration packet, matching the civil identity record.",
+        "Scan Irrigation plot query supporting papers in color so seals, dates, and all four corners stay readable."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Farmer registration",
+          "steps": [
+            {
+              "title": "Confirm the desk and the rule",
+              "body": "A farmer registers for a seasonal program Residents of Mauritania file this with Ministry of Agriculture."
+            },
+            {
+              "title": "Match identity papers",
+              "body": "The name, date of birth, and address on the Farmer registration form must match the identity document Mauritania already holds."
+            },
+            {
+              "title": "Submit and keep the reference",
+              "body": "Lodge Farmer registration at Ministry of Agriculture and store the receipt number so the request can be chased without starting again."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "petroleum-energy-mines",
+      "name": "Ministry of Petroleum, Energy and Mines",
+      "icon": "Zap",
+      "description": "This ministry covers hydrocarbons, electricity policy, and mining licences Residents of Mauritania use Ministry of Petroleum, Energy and Mines for this work.",
+      "services": [
+        {
+          "name": "SOMELEC connection",
+          "description": "A household applies for a SOMELEC power connection Residents of Mauritania file this with Ministry of Petroleum, Energy and Mines."
+        },
+        {
+          "name": "Mining licence query",
+          "description": "An operator asks which mining licence applies Residents of Mauritania file this with Ministry of Petroleum, Energy and Mines."
+        },
+        {
+          "name": "Fuel price notice",
+          "description": "A distributor checks the official fuel price notice Residents of Mauritania file this with Ministry of Petroleum, Energy and Mines."
+        }
+      ],
+      "commonIssues": [
+        "In Mauritania, which counter accepts SOMELEC connection when the applicant lives outside the main city",
+        "A Mining licence query file was sent back because a stamp, photo, or supporting page was missing",
+        "How to correct a legal-name spelling on Fuel price notice after the receipt was already issued"
+      ],
+      "documentTips": [
+        "Use the same legal name on every page of the SOMELEC connection packet, matching the civil identity record.",
+        "Scan Mining licence query supporting papers in color so seals, dates, and all four corners stay readable."
+      ],
+      "guidedFlows": [
+        {
+          "title": "SOMELEC connection",
+          "steps": [
+            {
+              "title": "Confirm the desk and the rule",
+              "body": "A household applies for a SOMELEC power connection Residents of Mauritania file this with Ministry of Petroleum, Energy and Mines."
+            },
+            {
+              "title": "Match identity papers",
+              "body": "The name, date of birth, and address on the SOMELEC connection form must match the identity document Mauritania already holds."
+            },
+            {
+              "title": "Submit and keep the reference",
+              "body": "Lodge SOMELEC connection at Ministry of Petroleum, Energy and Mines and store the receipt number so the request can be chased without starting again."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
